@@ -384,5 +384,11 @@ For an in‑depth overview, please visit the full retrospective document:
 
 ---
 
+## Capturas de pantalla
+
+![Catálogo de vehículos disponibles](screenshots/01_catalogo_vehiculos.jpg)
+
+---
+
 **Project Status**: ✅ Active Development  
-**Last Updated**: January 2026
+**Last Updated**: July 2026
