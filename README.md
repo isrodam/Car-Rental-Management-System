@@ -384,9 +384,9 @@ For an in‑depth overview, please visit the full retrospective document:
 
 ---
 
-## Capturas de pantalla
+## Screenshots
 
-![Catálogo de vehículos disponibles](screenshots/01_catalogo_vehiculos.jpg)
+![Available vehicles catalog](screenshots/01_catalogo_vehiculos.jpg)
 
 ---
 
