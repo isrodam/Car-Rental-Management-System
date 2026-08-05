@@ -386,7 +386,7 @@ For an in‑depth overview, please visit the full retrospective document:
 
 ## Screenshots
 
-![Available vehicles catalog](screenshots/01_catalogo_vehiculos.jpg)
+![Available vehicles catalog](screenshots/01_catalogo_vehiculos.png)
 
 ---
 
